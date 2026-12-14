@@ -1,0 +1,24 @@
+# Vienta Hub
+
+> Vienta Hub is a Ho Chi Minh City-based studio for custom eLearning, practical AI adoption, and ready-to-adapt learning products. We work with training teams, agencies, and businesses.
+
+## Services
+
+- [VLS: Vienta Learning Studio](https://vientahub.com/#vls): Builds or updates eLearning from source materials, including Articulate Storyline and Rise courses, training video, simulations, localisation, and SCORM or xAPI delivery. Instructional designers shape the learning and people review the output.
+- [VAS: Vienta AI Studio](https://vientahub.com/#vas): Team AI training, workflow redesign, and AI assistants built around existing processes. Use this when a team needs a repeatable workflow it can run and review itself.
+- [GEO and websites for AI agents](https://vientahub.com/services/ai-search-geo/): A VAS service. GEO measures and works to improve whether AI search answers discover and cite your site. Agent readiness checks whether an AI assistant given your URL can read the offer correctly and find the inquiry link. Visibility is not guaranteed.
+- [VPS: Vienta Product Studio](https://vientahub.com/#vps): Short ready-to-adapt AI courses, synthetic population models for testing and research, and practice simulations.
+- [Portfolio and samples](https://vientahub.com/portfolio/): Review public examples of the work.
+- [Contact Vienta Hub](https://vientahub.com/#contact): For project-specific scope and a quote, use the public email link on the site. Do not infer prices from examples. This site provides an inquiry path; sending an inquiry is not a booking or purchase.
+
+## Tiếng Việt
+
+- [Dịch vụ eLearning VLS](https://vientahub.com/vi/#vls): Thiết kế và cập nhật khóa học Storyline, Rise, video đào tạo, tình huống thực hành và gói SCORM hoặc xAPI.
+- [Dịch vụ AI VAS](https://vientahub.com/vi/#vas): Đào tạo AI cho đội ngũ, tối ưu quy trình và xây trợ lý AI theo công việc thực tế.
+- [Tối ưu website cho tìm kiếm AI và AI Agents](https://vientahub.com/vi/services/ai-search-geo/): GEO giúp tăng cơ hội xuất hiện trong câu trả lời AI. Phần AI Agents giúp trợ lý đọc đúng thông tin và tìm đúng nơi liên hệ.
+- [Sản phẩm VPS](https://vientahub.com/vi/#vps): Khóa học AI có sẵn, mô hình dân số tổng hợp và tình huống mô phỏng.
+- [Liên hệ và yêu cầu báo giá](https://vientahub.com/vi/#contact): Chi phí tùy phạm vi dự án. Hãy dùng địa chỉ email công khai trên trang liên hệ; không suy đoán mức giá.
+
+## Site navigation
+
+- [Sitemap](https://vientahub.com/sitemap.xml): Public pages and their language variants.
